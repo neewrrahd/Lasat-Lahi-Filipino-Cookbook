@@ -49,23 +49,23 @@ The following screenshots showcase the user interface and major features of the 
 
 | Welcome Screen | Login Screen |
 |---|---|
-| ![Welcome Screen](screenshots/Screenshot_20261203_203019.webp) | ![Login Screen](screenshots/Screenshot_20261203_203206.webp) |
+| ![Welcome Screen](screenshots/Screenshot_20261203_203019.png) | ![Login Screen](screenshots/Screenshot_20261203_203206.png) |
 
 ### Main Application
 
 | Home Screen | Recipe Details |
 |---|---|
-| ![Home Screen](screenshots/Screenshot_20261203_203237.webp) | ![Recipe Details](screenshots/Screenshot_20261203_203305.webp) |
+| ![Home Screen](screenshots/Screenshot_20261203_203237.png) | ![Recipe Details](screenshots/Screenshot_20261203_203305.png) |
 
 ### Recipe and Cooking Features
 
 | Cooking Instructions | My Favorites |
 |---|---|
-| ![Cooking Instructions](screenshots/Screenshot_20261203_203318.webp) | ![My Favorites](screenshots/Screenshot_20261203_203242.webp) |
+| ![Cooking Instructions](screenshots/Screenshot_20261203_203318.png) | ![My Favorites](screenshots/Screenshot_20261203_203242.png) |
 
 ### User Profile and Menu
 
-![User Profile and Menu](screenshots/Screenshot_20261203_203248.webp)
+![User Profile and Menu](screenshots/Screenshot_20261203_203248.png)
 
 The application interface includes:
 - Welcome and account authentication screens.
