@@ -1,0 +1,135 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/startScreenFragment">
+
+    <fragment
+        android:id="@+id/startScreenFragment"
+        android:name="com.example.lasatlahi.StartScreenFragment"
+        android:label="Start Screen"
+        tools:layout="@layout/fragment_start_screen">
+        <action
+            android:id="@+id/action_startScreen_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.lasatlahi.LoginFragment"
+        android:label="Sign In"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_previewFragment"
+            app:destination="@id/previewFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeScreenFragment"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/startScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.lasatlahi.RegisterFragment"
+        android:label="Sign Up"
+        tools:layout="@layout/fragment_register" />
+
+    <fragment
+        android:id="@+id/previewFragment"
+        android:name="com.example.lasatlahi.PreviewFragment"
+        android:label="Preview"
+        tools:layout="@layout/fragment_preview">
+        <action
+            android:id="@+id/action_preview_to_preferencesFragment"
+            app:destination="@id/preferencesFragment" />
+        <action
+            android:id="@+id/action_previewFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/startScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/preferencesFragment"
+        android:name="com.example.lasatlahi.PreferencesFragment"
+        android:label="Preferences"
+        tools:layout="@layout/fragment_preferences">
+        <action
+            android:id="@+id/action_preferencesFragment_to_homeScreenFragment"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/startScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.lasatlahi.HomeScreenFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home_screen">
+
+        <action
+            android:id="@+id/action_homeScreenFragment_to_recipeDetailFragment"
+            app:destination="@id/recipeDetailFragment" />
+        <action
+            android:id="@+id/action_homeScreenFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/startScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_favorites"
+        android:name="com.example.lasatlahi.FavoritesFragment"
+        android:label="My Favorites"
+        tools:layout="@layout/fragment_favorites">
+
+        <action
+            android:id="@+id/action_favoritesFragment_to_recipeDetailFragment"
+            app:destination="@id/recipeDetailFragment" />
+        <action
+            android:id="@+id/action_favoritesFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/startScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.lasatlahi.MenuFragment"
+        android:label="Menu"
+        tools:layout="@layout/fragment_menu">
+        <action
+            android:id="@+id/action_menuFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/startScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipeDetailFragment"
+        android:name="com.example.lasatlahi.RecipeDetailFragment"
+        android:label="Recipe Details"
+        tools:layout="@layout/fragment_recipe_detail" >
+    <action
+        android:id="@+id/action_recipeDetailFragment_to_cookingStepsFragment"
+        app:destination="@id/cookingStepsFragment" />
+    <argument
+        android:name="recipeName"
+        app:argType="string"
+        app:nullable="true" />
+</fragment>
+
+    <fragment
+        android:id="@+id/cookingStepsFragment"
+        android:name="com.example.lasatlahi.CookingStepsFragment"
+        android:label="Cooking Steps"
+        tools:layout="@layout/fragment_cooking_steps" >
+    <argument
+        android:name="recipe_name_arg"
+        app:argType="string" />
+</fragment>
+</navigation>

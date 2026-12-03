@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">lasatlahi</string>
+    <string name="destext">Lasa’t Lahi is a digital cookbook made to focus on those undiscovered dishes of the Philipppines. It will collect and share recipes that are not usually found in common restaurants or travel blogs. Each dish will have its own story, showing not just the ingredients and streps, but also the province it comes from and the culture.</string>
+    <string name="taytel">What is Lasa\'t Lahi?</string>
+    <string name="preference">Do you have any dietary\npreferences or restrictions?</string>
+    <string name="lasa_t_lahi">Lasa’t Lahi</string>
+    <string name="cook">Let\'s cook!</string>
+    <string name="bestrecipe">To offer you the best recipes we need to know your likes\nand dislikes</string>
+    <string name="start">Get Started →</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="tab_text_1">Tab 1</string>
+    <string name="tab_text_2">Tab 2</string>
+    <string name="recipe_image">Recipe Image</string>
+    <string name="title_home">Home</string>
+    <string name="title_favorites">Favorites</string>
+    <string name="title_settings">Settings</string>
+    <string name="desc_sinanglaw">This beef innards soup has been part of Ilocano diets for centuries, created to avoid wasting any part of the animal. It is typically served in early morning eateries known as “karinderyas” for workers and farmers. Its bitter taste, often from bile, reflects Ilocano preferences for bold and earthy flavors.</string>
+    <string name="desc_dinengdeng">Dinengdeng is a humble vegetable soup created by Ilocano farmers using what grows in their backyard. The use of bagoong provides a distinct salty flavor, making it hearty and inexpensive. It remains a daily household staple, showing Ilocanos\' ingenuity in simple yet nutritious cooking.</string>
+    <string name="desc_pinikpikan">Pinikpikan is a ritual chicken dish among Cordillera tribes, prepared with prayers to honor spirits. Its name comes from lightly bruising the chicken before cooking, believed to release flavor. Despite modernization, the dish retains cultural significance during ceremonies.</string>
+    <string name="desc_pinais_na_dulong">This dish uses dulong, tiny freshwater fish, which are abundant in Laguna de Bay. It is wrapped in banana leaves with coconut milk, echoing the local reliance on both lake and coconut harvests. Pinais remains a heritage dish of fishing families along the lakeshore.</string>
+    <string name="desc_puto_lanson">Originally from Iloilo but adopted in parts of Luzon, this cassava rice cake reflects mobility of recipes across islands. It is tied to agricultural cycles when cassava is harvested. Locals steam it in banana leaves for merienda or pasalubong.</string>
+    <string name="desc_pancit_sinanta">Sinanta is a rare noodle dish combining both egg noodles and glass noodles. It developed as a festive specialty, prepared only during big occasions. Locals consider it a culinary treasure unique to their city.</string>
+    <string name="desc_tinuom">Tinu-om is a heritage chicken dish from Cabatuan, wrapped in banana leaves and cooked in clay pots. The method preserves juices and infuses herbal flavors, showing indigenous cooking ingenuity. Families prepare it during celebrations, keeping its tradition alive.</string>
+    <string name="desc_linagpang">Linagpang is a dish that rescues leftover grilled fish or meat by turning it into a soup. It reflects rural frugality, ensuring nothing goes to waste. The smoky broth has become associated with home-style Visayan cooking.</string>
+    <string name="desc_binakud">Binakud is a leaf-wrapped rice dish made by Samar fisherfolk. The use of coconut milk reflects the island\'s abundant coconuts. It is a portable meal, traditionally carried during fishing trips.</string>
+    <string name="desc_binakol">Binakol is a chicken soup flavored with coconut water and meat, originating in Aklan. It shows creative use of coconuts, a vital resource in the region. Traditionally, it was cooked inside bamboo, linking it to indigenous cooking techniques.</string>
+    <string name="desc_kbl">KBL is a sour pork stew using pigeon peas (kadyos), jackfruit, and batuan fruit. It arose from rural households who maximized local harvests. Today it is a cultural icon of Iloilo cuisine.</string>
+    <string name="desc_utan_bisaya">Utan Bisaya is a vegetable soup made with malunggay, squash, and other backyard crops. It embodies resourcefulness, as households cook it with whatever greens are available. It continues to be an everyday dish in Visayan homes.</string>
+    <string name="desc_inubarang_manok">This chicken dish uses banana pith (ubad), a common rural ingredient in Panay. It shows creativity in using plant parts often discarded elsewhere. It is still a festive specialty in towns across Panay.</string>
+    <string name="desc_palapa">Palapa is a Maranao spice paste made from sakurab (native scallion),
+        chili, and ginger. It is a cornerstone of Maranao cuisine, used to flavor nearly every dish.
+        Its preparation and sharing signify hospitality and community ties.
+    </string>
+    <string name="desc_balbacua">Balbacua is a slow-cooked oxtail stew introduced by Spanish and
+        Mexican influences. In Mindanao, it is enriched with peanuts and spices, creating a
+        gelatinous texture. It remains a popular dish for fiestas and Sunday meals.
+    </string>
+    <string name="desc_panara">Panara is a fried turnover filled with bean sprouts, developed by
+        Visayan settlers in Mindanao. It reflects the blending of Luzon-Visayas food traditions with
+        Mindanao\'s produce. Today, it is a street food in small towns.
+    </string>
+    <string name="desc_tiula_itum">Tiula Itum is a Tausug black soup colored with charred coconut.
+        It is a dish of prestige, served during weddings and important feasts. Its dark color
+        symbolizes strength and tradition among the Tausug.
+    </string>
+    <string name="desc_pyanggang_manok">Pyanggang Manok is chicken marinated in spices and grilled,
+        then simmered in burnt coconut sauce. It is closely tied to Tausug culinary identity. The
+        dish highlights the creativity of blending smoke and spice.
+    </string>
+    <string name="desc_sinina">Sinina is a spiced beef or goat curry popular in Maguindanao. It is
+        often served during Eid and family milestones. Its heavy use of turmeric and coconut
+        reflects Islamic and Southeast Asian influences.
+    </string>
+    <string name="desc_piyaren_udang">Piyaren Udang is a Maranao prawn curry prepared with palapa
+        and turmeric. It is a festive dish associated with prosperity due to the use of seafood.
+        Families prepare it during weddings and high celebrations.
+    </string>
+    <string name="desc_kinilaw_na_bariles">Kinilaw na Bariles uses tuna from General Santos, the
+        “tuna capital” of the Philippines. It reflects Mindanao’s fishing economy and indigenous raw
+        preparations. The dish is a point of pride among coastal communities.
+    </string>
+    <string name="desc_piaparan">Piaparan is chicken or seafood cooked with grated coconut and
+        turmeric. It is prepared during important life events and symbolizes festivity. Its layered
+        flavors showcase Maranao culinary sophistication.
+    </string>
+
+    <string name="desc_ginataang_kuhol">This dish uses freshwater snails cooked in coconut milk, collected from rice fields. It demonstrates ingenuity in using overlooked protein sources. It is popular during rainy seasons when snails are plentiful.
+    </string>
+    <string name="desc_biyaring">Biyaring is a dish of finely minced beef mixed with spices, shaped, and fried. It is often served during weddings as finger food. The practice shows the Maguindanao preference for finely textured dishes.
+    </string>
+    <string name="desc_tinagtag">Tinagtag is a traditional rice flour snack deep-fried into thin nets, resembling lace. It is made by women during Eid celebration and family gatherings. The delicate form reflects both artistry and festivity.
+    </string>
+
+    <string name="recipe_image_description">Description for the recipe image</string>
+    <!-- ... other strings ... -->
+    <string name="recipe_details_not_found_message">Recipe details not found.</string>
+    <string name="error_recipe_not_specified_message">Error: Recipe not specified.</string>
+    <string name="added_to_favorites_status">added to favorites.</string>
+    <string name="removed_from_favorites_status">removed from favorites.</string>
+    <string name="start_cooking_toast_prefix">Starting to cook</string>
+    <string name="back_button_description">Back</string>
+
+</resources>

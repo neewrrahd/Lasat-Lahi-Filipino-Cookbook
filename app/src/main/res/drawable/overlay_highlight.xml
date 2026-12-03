@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#80225225"/> <!-- Semi-transparent Yellow (AA RRGGBB) -->
+    <!-- #80 is about 50% opacity -->
+    <corners android:radius="20dp"/> <!-- Match CardView corner radius -->
+    <!-- Optional: Add a border to the overlay itself if you want a double border effect -->
+    <!-- <stroke android:width="2dp" android:color="#FFD700" /> -->
+</shape>
