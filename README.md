@@ -41,6 +41,41 @@ The application focuses on presenting Filipino cuisine in an organized and user-
 
 ---
 
+## 📸 Application Screenshots
+
+The following screenshots showcase the user interface and major features of the Lasa't Lahi mobile application.
+
+### Welcome and Authentication
+
+| Welcome Screen | Login Screen |
+|---|---|
+| ![Welcome Screen](screenshots/Screenshot_20261203_203019.webp) | ![Login Screen](screenshots/Screenshot_20261203_203206.webp) |
+
+### Main Application
+
+| Home Screen | Recipe Details |
+|---|---|
+| ![Home Screen](screenshots/Screenshot_20261203_203237.webp) | ![Recipe Details](screenshots/Screenshot_20261203_203305.webp) |
+
+### Recipe and Cooking Features
+
+| Cooking Instructions | My Favorites |
+|---|---|
+| ![Cooking Instructions](screenshots/Screenshot_20261203_203318.webp) | ![My Favorites](screenshots/Screenshot_20261203_203242.webp) |
+
+### User Profile and Menu
+
+![User Profile and Menu](screenshots/Screenshot_20261203_203248.webp)
+
+The application interface includes:
+- Welcome and account authentication screens.
+- Regional Filipino recipe browsing.
+- Detailed recipe information and ingredients.
+- Step-by-step cooking instructions.
+- Personalized favorite recipes.
+- User profile and account management.
+
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
